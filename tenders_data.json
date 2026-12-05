@@ -1,14 +1,8 @@
 {
-  "updated": "2026-12-04",
-  "last_successful_update": "2026-12-04",
+  "updated": "2026-12-05",
+  "last_successful_update": "2026-12-05",
   "health": "ok",
   "history": [
-    {
-      "timestamp": "2026-11-04 12:53",
-      "date": "2026-11-04",
-      "status": "ok",
-      "count": 3
-    },
     {
       "timestamp": "2026-11-05 13:01",
       "date": "2026-11-05",
@@ -182,6 +176,12 @@
       "date": "2026-12-04",
       "status": "ok",
       "count": 3
+    },
+    {
+      "timestamp": "2026-12-05 14:09",
+      "date": "2026-12-05",
+      "status": "ok",
+      "count": 4
     }
   ],
   "tenders": [
@@ -194,7 +194,7 @@
       "deadline": "2026-12-09 14:00",
       "ended": false,
       "link": "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=ivoHxnPe2LMDGQBSCP33CQ==",
-      "days_remaining": 5
+      "days_remaining": 4
     },
     {
       "title": "توفير أدوات تطبيق إجراء التحفظ والتحريز",
@@ -205,7 +205,7 @@
       "deadline": "2026-12-09 16:00",
       "ended": false,
       "link": "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=4dzjth3rykgH%20%20TAqMfyDQ==",
-      "days_remaining": 5
+      "days_remaining": 4
     },
     {
       "title": "توريد وتحديث منظومة الشبكات لمراكز البيانات في",
@@ -216,7 +216,18 @@
       "deadline": "2026-12-22 16:00",
       "ended": false,
       "link": "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=oAVtuZVkR8eh8hfb4wiLSQ==",
-      "days_remaining": 18
+      "days_remaining": 17
+    },
+    {
+      "title": "تجديد التشغيل والصيانة لتقنية المعلومات",
+      "tender_number": "2026000271",
+      "reference_number": "260639002885",
+      "agency": "وزارة الطاقة - شعبة المشتريات - الرياض",
+      "publish_date": "2026-12-04",
+      "deadline": "2027-01-03 09:59",
+      "ended": false,
+      "link": "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=f3Qe3t4xiwRbiHsgRMaqPw==",
+      "days_remaining": 29
     }
   ]
 }
