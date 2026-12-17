@@ -1,14 +1,8 @@
 {
-  "updated": "2026-12-16",
-  "last_successful_update": "2026-12-16",
+  "updated": "2026-12-17",
+  "last_successful_update": "2026-12-17",
   "health": "ok",
   "history": [
-    {
-      "timestamp": "2026-11-16 13:29",
-      "date": "2026-11-16",
-      "status": "ok",
-      "count": 4
-    },
     {
       "timestamp": "2026-11-17 14:14",
       "date": "2026-11-17",
@@ -182,6 +176,12 @@
       "date": "2026-12-16",
       "status": "ok",
       "count": 4
+    },
+    {
+      "timestamp": "2026-12-17 11:33",
+      "date": "2026-12-17",
+      "status": "ok",
+      "count": 4
     }
   ],
   "tenders": [
@@ -194,7 +194,7 @@
       "deadline": "2026-12-22 16:00",
       "ended": false,
       "link": "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=4dzjth3rykgH%20%20TAqMfyDQ==",
-      "days_remaining": 6
+      "days_remaining": 5
     },
     {
       "title": "توريد وتحديث منظومة الشبكات لمراكز البيانات في",
@@ -205,7 +205,7 @@
       "deadline": "2026-12-22 16:00",
       "ended": false,
       "link": "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=oAVtuZVkR8eh8hfb4wiLSQ==",
-      "days_remaining": 6
+      "days_remaining": 5
     },
     {
       "title": "تجديد التشغيل والصيانة لتقنية المعلومات",
@@ -213,10 +213,10 @@
       "reference_number": "260639002885",
       "agency": "وزارة الطاقة - شعبة المشتريات - الرياض",
       "publish_date": "2026-12-04",
-      "deadline": "2027-01-03 09:59",
+      "deadline": "2027-01-03 15:00",
       "ended": false,
       "link": "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=f3Qe3t4xiwRbiHsgRMaqPw==",
-      "days_remaining": 18
+      "days_remaining": 17
     },
     {
       "title": "الدعم الفني لأنظمة فيوجن 2026",
@@ -227,7 +227,7 @@
       "deadline": "2027-01-13 09:59",
       "ended": false,
       "link": "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=vswxfPEjj8irAo2CfROYFw==",
-      "days_remaining": 28
+      "days_remaining": 27
     }
   ]
 }
